@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #241c15;
+  background: #ffe7c2;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  background-color: #ffe7c2;
+  background-image: radial-gradient(#241c1526 1.15px, transparent 1.15px);
+  background-size: 16px 16px;
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
+
+.receipt {
+  background-image: linear-gradient(180deg, #fff8ee 0%, #fff3df 100%);
+}
+
+.receipt::before,
+.receipt::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  height: 14px;
+  background: radial-gradient(circle, #ffe7c2 5px, transparent 6px);
+  background-size: 18px 14px;
+  background-repeat: repeat-x;
+}
+
+.receipt::before { top: -7px; }
+.receipt::after { bottom: -7px; }
+
+@keyframes slam {
+  0% { transform: rotate(-12deg) scale(1.35); opacity: 0; }
+  100% { transform: rotate(-6deg) scale(1); opacity: 1; }
+}
+
+.stamp-in { animation: slam 0.38s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+
+@keyframes float-up {
+  0% { transform: translateY(16px) rotate(0deg); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-70px) rotate(12deg); opacity: 0; }
+}
+
+.burst-bit {
+  position: absolute;
+  top: 28px;
+  font-family: "ZCOOL KuaiLe", "Microsoft YaHei", cursive;
+  font-size: 28px;
+  animation: float-up 1s ease-out both;
+}
+
+.code-card {
+  overflow: hidden;
+  border: 3px solid #241c15;
+  border-radius: 18px;
+  background: #241c15;
+  color: #fff6e4;
+  box-shadow: 4px 4px 0 #241c15;
+}
+
+.code-card pre {
+  margin: 0;
+  padding: 14px 16px 16px;
+  overflow-x: auto;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.hljs-comment { color: #f0c36a; }
+.hljs-keyword, .hljs-built_in { color: #ffb4a8; }
+.hljs-string { color: #9dffce; }
+.hljs-number, .hljs-literal { color: #ffe08a; }
+.hljs-variable, .hljs-params { color: #fff6e4; }
+.hljs-title, .hljs-function { color: #9fd4ff; }
+
+.inline-code {
+  border-radius: 6px;
+  background: #ffd23f;
+  padding: 0 4px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.92em;
+}
+
+.prose-plan h2 {
+  margin: 18px 0 8px;
+  font-family: "ZCOOL KuaiLe", "Microsoft YaHei", cursive;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.prose-plan p, .prose-plan li { margin: 6px 0; line-height: 1.7; }
+.prose-plan ol, .prose-plan ul { padding-left: 1.2rem; }
+.prose-plan a { color: #e23d2b; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.prose-plan table { width: 100%; border-collapse: collapse; }
+.prose-plan th, .prose-plan td { border: 2px solid #241c15; padding: 6px 8px; }

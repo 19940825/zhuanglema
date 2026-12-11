@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #241c15;
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  background-color: #ffe7c2;
+  background-image: radial-gradient(#241c1526 1.15px, transparent 1.15px);
+  background-size: 16px 16px;
+}
+
+button, input, textarea { font-family: inherit; }
+
+.code-card {
+  overflow: hidden;
+  border: 3px solid #241c15;
+  border-radius: 16px;
+  background: #241c15;
+  color: #fff6e4;
+}
+
+.code-card pre {
+  margin: 0;
+  padding: 12px;
+  overflow-x: auto;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.hljs-comment { color: #f0c36a; }
+.hljs-keyword, .hljs-built_in { color: #ffb4a8; }
+.hljs-string { color: #9dffce; }
+.hljs-number, .hljs-literal { color: #ffe08a; }
+
+.prose-plan h2 { margin: 14px 0 6px; font-family: "ZCOOL KuaiLe", cursive; font-size: 24px; }
+.prose-plan p, .prose-plan li { margin: 4px 0; line-height: 1.6; }
+.prose-plan a { color: #e23d2b; font-weight: 800; }
